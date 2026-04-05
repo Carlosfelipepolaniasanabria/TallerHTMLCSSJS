@@ -1,0 +1,138 @@
+/* ===== CALCULADORA ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.calculator-container h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.calculator {
+    background: #333;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 300px;
+}
+
+.display {
+    margin-bottom: 20px;
+}
+
+#pantalla {
+    width: 90%;
+    padding: 20px;
+    font-size: 2em;
+    border: none;
+    border-radius: 8px;
+    background: #222;
+    color: #fff;
+    text-align: right;
+    font-weight: bold;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn-calc {
+    padding: 20px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #555;
+    color: white;
+}
+
+.btn-calc:hover {
+    background: #666;
+    transform: scale(1.05);
+}
+
+.btn-calc:active {
+    transform: scale(0.95);
+}
+
+.btn-operator {
+    background: #667eea;
+}
+
+.btn-operator:hover {
+    background: #5568d3;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    grid-column: 1 / 2;
+}
+
+.btn-clear:hover {
+    background: #c0392b;
+}
+
+.btn-equals {
+    background: #2ecc71;
+    grid-column: span 2;
+}
+
+.btn-equals:hover {
+    background: #27ae60;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    .button-container {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .iframe-container {
+        height: 400px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .calculator {
+        max-width: 280px;
+    }
+}
